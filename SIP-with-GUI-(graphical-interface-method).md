@@ -1,1 +1,4 @@
-![SIP GUI](https://github.com/PouletAxel/SIPImage/blob/master/gui.jpeg)
+### GUI help
+
+
+ <img src="https://github.com/PouletAxel/SIPImage/blob/master/gui.jpeg" width="400">
