@@ -9,4 +9,4 @@ signal in Hi-C maps. This program is written in java and can be run on Linux, Wi
 includes either command line options or a graphical user interface.
 
 Follow the links below to get started:
-[https://github.com/PouletAxel/SIP/wiki/SIP-Quick-Start](quick start)
+* [Quick Start](https://github.com/PouletAxel/SIP/wiki/SIP-Quick-Start)
