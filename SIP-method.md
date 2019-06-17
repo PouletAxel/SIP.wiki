@@ -10,5 +10,35 @@ _valueNormalized = 1 + ((value − expected)⁄expected + 1)_
 
 and is used to compute the loops score (Figure 1).
 
+<img src="https://github.com/PouletAxel/SIPImage/blob/master/nbds162.jpeg" width="1000">
+
 ## Image Processing methods
+
+Image processing methods are used to **smooth the signal**, to **increase the contrast**, to **decrease the noise of the image**, and to **detect loop candidates**.
+
+The first step utilizes **Gaussian blurring** to smooth the Hi-C signal and avoid detection of outlier pixel signals. Afterwards, **contrast enhancement**, increases the contrast between the background and the signal of interest _(Schneider et al., 2012)_. 
+
+Then **white top-hat** (mathematical morphology method _(Beucher and Meyer, 1993)_) from MorpholibJ plugin is used to homogenize the background and make bright structures easier to detect _(Legland et al., 2016)_. The last step is uses Minimum and Maximum Filter _(Schneider et al., 2012)_ combinations to remove isolated pixels and further homogenize the background. These steps provide a corrected image of the interactions (Figure 1).
+
 ## Detection of regional maxima and loop filtering
+
+The **regional maxima** detection algorithm available from _imageJ_ is used to detect candidate loops _(Schneider et al., 2012)_. 
+
+Then the **distance normalized values** from the original matrix are used to remove potential false positives. This filtering includes several steps. 
+
+The _first step_ is to exclude pixels near columns and rows with insufficient data (the default is to filter any with >= 6 pixels with zero values in the surrounding 24 pixel neighborhood. 
+
+The _second filter_ is to remove pixels without heightened interactions compared to the surrounding 8 pixel neighborhood and the 24 pixel neighborhood. Additional loops must display a decay value between these neighborhoods to avoid isolated enriched pixels.
+
+A _third filter_ is to remove low signal pixels with a **normalized value < 0.30**. Candidate loops are then filtered so that the center pixel **1.2 fold higher than nearby pixels** (PA score). Loops are filtered based on a **Poisson CDF function** such that the probability that the center pixel is higher than the nearby pixels is higher than 0.9. Finally, candidate loops are filtered if their PA score is lower than the PA scores of a top percentage of random sites (_e.g. FDR 0.01 filters by value of top 1% random sites_).
+
+
+## Bibliography
+
+Durand, N.C., Shamim, M.S., Machol, I., Rao, S.S.P., Huntley, M.H., Lander, E.S., Aiden, E.L., 2016. Juicer Provides a One - Click System for Analyzing Loop-Resolution Hi-C Experiments. Cell Syst. 3, 95–98. https://doi.org/10.1016/j.cels.2016.07.002
+
+Legland, D., Arganda-Carreras, I., Andrey, P., 2016. MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics 32, 3532–3534. https://doi.org/10.1093/bioinformatics/btw413
+
+Schneider, C.A., Rasband, W.S., Eliceiri, K.W., 2012. NIH Image to ImageJ: 25 years of image analysis. Nat. Methods 9,
+671–675. https://doi.org/10.1038/nmeth.2089.
+
