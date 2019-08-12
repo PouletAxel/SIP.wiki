@@ -63,3 +63,6 @@ Whether or not to delete the image files created during loop detection.
 
 #### -fdr
 The empirical fdr value to use.
+
+#### -isDroso: 
+default false, if true aplly specific filter due to the specific enrichment of loops in D. mel
