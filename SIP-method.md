@@ -10,7 +10,7 @@ _valueNormalized = 1 + ((value − expected)⁄expected + 1)_
 
 and is used to compute the loops score (Figure 1).
 
-<img src="https://github.com/PouletAxel/SIPImage/blob/master/nbds162.jpeg" width="1000">
+<img src="https://github.com/PouletAxel/SIPImage/blob/master/guiSIP.jpeg" width="1000">
 
 ## Image Processing methods
 
