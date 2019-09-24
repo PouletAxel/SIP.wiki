@@ -31,10 +31,6 @@ The amount of smoothing applied to help decrease artifacts. We recommend leaving
 #### -cpu
 Specifies the number of CPUs used for SIP processing (default 1).
 
-#### -hichip
-Use this option for calling loops in HiChIP data. Caution: loop calling in HiChIP has not been extensively
-validated.
-
 #### -factor
 Specifies if loop calling should be performed at multiple resolutions.
 
@@ -52,7 +48,7 @@ The initial threshold at which loops are detected.
 
 #### -nbZero
 Used to filter false positives close to unmappable regions by examining the number of pixels in the
-neighborhood that are zero.
+neighbourhood that are zero.
 
 #### -norm
 The normalization scheme to use. We recommend Knight-Ruiz (KR / balanced) from juicer. Must be present
