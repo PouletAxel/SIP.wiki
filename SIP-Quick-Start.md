@@ -27,8 +27,8 @@ Usage:
 * `java -jar SIP.jar hic <hicFile> <chrSizeFile> <Output> <juicerToolsPath> [options]`
 * `java -jar SIP.jar processed <Directory with processed data> <chrSizeFile> <Output> [options]`
 
-For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/download/SIP_HiC_v1/SIP_Manual.pdf))
+For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/download/SIP_HiC_v1.3.3/SIP_Manual.pdf))
 
 ## GUI usage
 
-For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/download/SIP_HiC_v1/SIP_Manual.pdf))
+For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/download/SIP_HiC_v1.3.3/SIP_Manual.pdf))
