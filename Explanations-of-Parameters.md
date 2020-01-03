@@ -1,4 +1,4 @@
-SIP was designed to run quickly and to provide users with complete control over the parameters so that optimization if feasible. To optimize parameters we suggest running SIP on a single chromosome (only include one chromosome in the size file) and checking the results visually in Juicebox. This guide is meant to provide information for this parameter optimization process.
+SIP was designed to run quickly and to provide users with complete control so that optimization of loops is feasible. To optimize parameters we suggest running SIP on a single chromosome (only include one chromosome in the size file) and checking the results visually in [Juicebox]https://github.com/aidenlab/Juicebox. This guide is meant to provide information for the parameters during the optimization process.
 
 #### hic or processed method:
 
@@ -28,7 +28,7 @@ This determines the size of each chunk of the matrix. For example -mat 2000 at 5
 The number of bins around the diagonal to ignore which affects the minimum size of the loop that is called. This should be changed empirically based on the noise at the diagonal in each dataset. For example -d 6 will remove 6 pixels at the diagonal. This will remove 30 kb at 5 kb resolution, but 60 kb at 10 kb resolution. We encourage users to adjust -d when altering -res. Increasing -d reduces the number of false positives near the diagonal due to high variability in this intense signal. 
 
 #### -g
-The amount of smoothing applied to help decrease artifacts. This helps to remove isolate pixels of intense signal. The default of 1.5 is for a human cell line with 2.4 billion intra-chromosomal read binned at 5 kb resolution. However, users may with to change this setting based upon the noise in the data. For example if there are many false positives called due to isolated intense pixels, we suggest increasing -g. If there are many loops that are not called, users can decrease -g. Similarly, at 10 kb or 25 kb resolutions, loops may appear more punctate and thus a lower -g could be pertinent. We suggest altering -g and -fdr the most during optimization. During processing, SIP outputs the number of loops identified by the image processing before fdr filtering. If not enough are identified during the image processing, you may wish to decrease -g.
+The amount of smoothing applied to help decrease artifacts. This helps to remove potential false positives corresponding to isolated pixels of intense signal. The default of 1.5 is for a human cell line with 2.4 billion intra-chromosomal read binned at 5 kb resolution. However, users may wish to change this setting based upon the noise in the data. For example if there are many false positives called due to isolated intense pixels, we suggest increasing -g. If there are many loops that are not called, users can decrease -g. Similarly, at 10 kb or 25 kb resolutions, loops may appear more punctate and thus a lower -g could be pertinent. We suggest altering -g and -fdr the most during optimization. During processing, SIP outputs the number of loops identified by the image processing before fdr filtering. If not enough loops are identified during the image processing, you may wish to decrease -g.
 
 #### -cpu
 Specifies the number of CPUs used for SIP processing (default 1). We suggest one per chromosome.
@@ -51,21 +51,21 @@ HiC data is low and sparse you can increase it.
 
 #### -t
 The initial threshold at which loops are detected. Increase it and you will obtain fewer loops that are more
-robust, decrease and you will obtain more loops with a lot of potential false positive.
+robust, decrease and you will obtain more loops with a lot of potential false positives.
 
 #### -nbZero
-Used to filter false positives close to un-mappable regions by examining the number of pixels in the
-neighbourhood that are zero. Increase the number of zero allowed around. So loops can be detected in region less enriched.
+Used to filter false positives close to unmappable regions by examining the number of pixels in the
+neighborhood that are zero. A lower value could cause false positives to be called near repetitive regions. If you notice false positives near sparse data, try increasing this value.
 
 #### -norm
 The normalization scheme to use. We recommend Knight-Ruiz (KR / balanced) from juicer. Must be present
-in the .hic file.
+in the .hic file. However, without enough sequencing depth it may be impossible to perform matrix balancing for some chromosomes. We recommend ensuring that each chromosome has a KR vector before starting. Otherwise VC_SQRT is a suitable alternative.
 
 #### -del
 Whether or not to delete the image files created during loop detection.
 
 #### -fdr
-The empirical fdr value to use.
+The empirical fdr value to use. This sets the number of loops that are less than or equal to the enrichment of nearby random sites. As mentioned above, during processing SIP outputs the number of loops called during the image recognition vs after the FDR filtering. If too many loops are removed during FDR filtering, users can decrease the stringency. The -g and -fdr options are the parameters we recommend optimizing the most. For example, with less smoothing, you may want a stricter FDR and vice versa.
 
 #### -isDroso: 
-default false, if true apply specific filter due to the specific enrichment of loops in D. mel. You can used this parameter if you HiC map is similar to drosophila one, with loop characterized less by the decay, so the region enrichment filter are removed if this parameter is true.
+Default is false. Set this option to apply a specific filter due to looping characteristics in D. mel. You can used this parameter if your HiC map is similar to Drosophila one, where loops do not show the same decay as in human cells. Setting this parameter removes the regional enrichment filter.
