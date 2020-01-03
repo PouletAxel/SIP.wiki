@@ -1,4 +1,4 @@
-SIP was designed to run quickly and to provide users with complete control so that optimization of loops is feasible. To optimize parameters we suggest running SIP on a single chromosome (only include one chromosome in the size file) and checking the results visually in [Juicebox]https://github.com/aidenlab/Juicebox. This guide is meant to provide information for the parameters during the optimization process.
+SIP was designed to run quickly and to provide users with complete control so that optimization of loops is feasible. To optimize parameters we suggest running SIP on a single chromosome (only include one chromosome in the size file) and checking the results visually in [Juicebox](https://github.com/aidenlab/Juicebox). This guide is meant to provide information for the parameters during the optimization process.
 
 #### hic or processed method:
 
