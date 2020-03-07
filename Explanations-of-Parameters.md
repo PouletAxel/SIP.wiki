@@ -69,3 +69,6 @@ The empirical fdr value to use. This sets the number of loops that are less than
 
 #### -isDroso: 
 Default is false. Set this option to apply a specific filter due to looping characteristics in D. mel. You can used this parameter if your HiC map is similar to Drosophila one, where loops do not show the same decay as in human cells. Setting this parameter removes the regional enrichment filter.
+
+#### -isAccurate:
+Default is false. Set this option to sacrifice speed but to ensure the same list of loops gets called each time SIP is run. If left as false, SIP will quickly output a list of loops, but may miss a few here or there. We recommend the default while optimizing loop calling parameters. After you have settled on final parameters, set -isAccurate in order to get a consistent set of final loops. 
