@@ -42,4 +42,6 @@ Legland, D., Arganda-Carreras, I., Andrey, P., 2016. MorphoLibJ: integrated libr
 Schneider, C.A., Rasband, W.S., Eliceiri, K.W., 2012. NIH Image to ImageJ: 25 years of image analysis. Nat. Methods 9,
 671–675. https://doi.org/10.1038/nmeth.2089.
 
-## If you use SIP or SIPMeta please cite Rowley MJ, Poulet A, Nichols M, Bixler B, Sanborn A, Brouhard E, Hermetz K, Linsenbaum H, Csankovszki G, Lieberman Aiden E, Corces VG. 2020. Analysis of Hi-C data using SIP effectively identifies loops in organisms from C. elegans to mammals. Genome Res. doi: 10.1101/gr.257832.119 
+## Citing SIP
+
+If you use SIP or SIPMeta please cite Rowley MJ, Poulet A, Nichols M, Bixler B, Sanborn A, Brouhard E, Hermetz K, Linsenbaum H, Csankovszki G, Lieberman Aiden E, Corces VG. 2020. Analysis of Hi-C data using SIP effectively identifies loops in organisms from C. elegans to mammals. Genome Res. doi: 10.1101/gr.257832.119 
