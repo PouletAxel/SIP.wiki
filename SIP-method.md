@@ -33,7 +33,7 @@ The _second filter_ is to remove pixels without heightened interactions compared
 A _third filter_ is to remove low signal pixels with a **normalized value < 0.30**. Candidate loops are then filtered so that the center pixel **1.2 fold higher than nearby pixels** (PA score). Loops are filtered based on a **Poisson CDF function** such that the probability that the center pixel is higher than the nearby pixels is higher than 0.9. Finally, candidate loops are filtered if their PA score is lower than the PA scores of a top percentage of random sites (_e.g. FDR 0.01 filters by value of top 1% random sites_).
 
 
-## Bibliography
+## Bibliography of incorporated methods
 
 Durand, N.C., Shamim, M.S., Machol, I., Rao, S.S.P., Huntley, M.H., Lander, E.S., Aiden, E.L., 2016. Juicer Provides a One - Click System for Analyzing Loop-Resolution Hi-C Experiments. Cell Syst. 3, 95–98. https://doi.org/10.1016/j.cels.2016.07.002
 
@@ -42,3 +42,4 @@ Legland, D., Arganda-Carreras, I., Andrey, P., 2016. MorphoLibJ: integrated libr
 Schneider, C.A., Rasband, W.S., Eliceiri, K.W., 2012. NIH Image to ImageJ: 25 years of image analysis. Nat. Methods 9,
 671–675. https://doi.org/10.1038/nmeth.2089.
 
+## If you use SIP or SIPMeta please cite Rowley MJ, Poulet A, Nichols M, Bixler B, Sanborn A, Brouhard E, Hermetz K, Linsenbaum H, Csankovszki G, Lieberman Aiden E, Corces VG. 2020. Analysis of Hi-C data using SIP effectively identifies loops in organisms from C. elegans to mammals. Genome Res. doi: 10.1101/gr.257832.119 
