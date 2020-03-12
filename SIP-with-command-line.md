@@ -48,8 +48,6 @@ More info on the parameters [here](https://github.com/PouletAxel/SIP/wiki/Explan
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **-isDroso**: default false, if true apply extra filter to help detect loops similar to those found in D. melogaster cells.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **-isAccurate**: sacrifice speed for increased accuracy (default false).
-
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **-h, --help** print help
