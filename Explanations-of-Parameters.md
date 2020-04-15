@@ -18,6 +18,8 @@ _The processed files have this format (tabulated file without header):_
 
 If generating your own processed files, divide the chromosome into small chunks (10 Mb) with all the chunks in each chromosome placed in a directory with the chromosome name. Each chromosome should have own directory with multiple files corresponding to each chunk. The file name recognized by SIP requires the chromosome name, the start coordinate of the chunk, and the end coordinate of the chunk (eg: 1_5000000_14999999.txt). The program will run for each chromosome specified in the chromosome size file. If you want to run SIP on single chromosome, then only include that chromosome in your size file.
 
+SIP was meant to run quickly with user-control of many parameters. Therefore we recommend testing several times on a single chromosome and changing the parameters each time to best fit with the data. Pay particular attention to -g and -fdr options.
+ 
 #### -res
 Choose the resolution that best suits the data. We recommend **5 kb for high resolution datasets** and **10 kb for others**. You can also choose to call loops at 5, 10, and 25 kb by setting this to 5000 and then setting **- factor 4**. **The resolution chosen must be present in the .hic file**. If your matrix is sparse choosing a larger bin size here may provide better results. The resolution must be in the .hic file.
 
