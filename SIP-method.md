@@ -3,15 +3,29 @@
 
 We utilize juicer tools (https://github.com/aidenlab/juicer/wiki) with .hic file to retrieve this information for each chromosomal chunk (chunk size depending on the size of the matrix chosen by the user) (Durand et al., 2016). And cooler (https://github.com/mirnylab/cooler) and cooltools (https://github.com/mirnylab/cooltools) are used for .mcool file (Abdennur and Mirny, 2019).
 
+#### Juicer tools
+
 Data is dumped at the resolution and with the normalization chosen by the user (normalization options created from **juicer** are KR/NONE/VC/VC_SQRT). **KR** normalization is preferred. Furthermore, the **Coverage vector (VC)** is also retrieved at the same resolution to filter rows and columns within the matrix with insufficient data.
 
-##cool explanation here...
+The genome is analyzed by **sliding windows** depending on the **resolution** and **matrix size** specified by the user. For example, a resolution of 5kb with a matrix size of 2000 (default parameters) covers a 10Mb region. Retrieved data is used in two way (1) Observed minus expected (OmE) and (2) distance normalized by the formula :
 
-The genome is analyzed by **sliding windows** depending on the **resolution** and **matrix size** specified by the user. For example, a resolution of 5kb with a matrix size of 2000 (default parameters) covers a 10Mb region. Retrieved data is distance normalized by the formula:
+_(1) OmE= observedValue - expected_
 
-_valueNormalized = (value + 1)⁄(expected + 1)_ 
+_(2) normalizedValue = (observedValue + 1)⁄(expected + 1)_ 
 
-and is used to compute the loops score (Figure 1).
+
+#### Cooler and cooltools
+For the mcool file, SIP needs the last version available of cooltools (version >= 0.3.0) and cooler (version >= 0.8.6). First _cooltools compute-expected_ is used to compute the normalized expected vector, and then _cooler dump_ is used to dump the observed data weighted. 
+
+The genome is analyzed by **sliding windows** depending on the **resolution** and **matrix size** specified by the user. For example, a resolution of 5kb with a matrix size of 2000 (default parameters) covers a 10Mb region. Retrieved data is used in two way (1) Observed minus expected (OmE) and (2) distance normalized by the formula :
+Because teh value obtain via cooler an coolstools are really we apply a factor on each formula.
+
+_(1) OmE= observedValue*1000 - expected*1000_
+
+_(2) normalizedValue = (observedValue*10000 + 1)⁄(expected*10000 + 1)_ 
+
+
+OmE and normalizedValue are used to respectively detect and compute the loops score (Figure 1).
 
 <img src="https://github.com/PouletAxel/SIPImage/blob/master/guiSIP.jpeg" width="1000">
 
