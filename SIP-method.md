@@ -1,7 +1,7 @@
 ## Dumping Data 
 **SIP** was developed to analyze the hic experiment based on the .hic file or .mcool. The first step of SIP is to obtain the raw interaction values for the resolution (bin size) chosen by the user.
 
-We utilize juicer tools (https://github.com/aidenlab/juicer/wiki) with .hic file to retrieve this information for each chromosomal chunk (chunk size depending on the size of the matrix chosen by the user). And cooler (https://github.com/mirnylab/cooler) and cooltools (https://github.com/mirnylab/cooltools) are used for .mcool file.
+We utilize juicer tools (https://github.com/aidenlab/juicer/wiki) with .hic file to retrieve this information for each chromosomal chunk (chunk size depending on the size of the matrix chosen by the user) (Durand et al., 2016). And cooler (https://github.com/mirnylab/cooler) and cooltools (https://github.com/mirnylab/cooltools) are used for .mcool file (Abdennur and Mirny, 2019).
 
 Data is dumped at the resolution and with the normalization chosen by the user (normalization options created from **juicer** are KR/NONE/VC/VC_SQRT). **KR** normalization is preferred. Furthermore, the **Coverage vector (VC)** is also retrieved at the same resolution to filter rows and columns within the matrix with insufficient data.
 
@@ -37,6 +37,7 @@ A _third filter_ is to remove low signal pixels with a **normalized value < 0.30
 
 
 ## Bibliography of incorporated methods
+Abdennur, N., and Mirny, L. (2019). Cooler: scalable storage for Hi-C data and other genomically labeled arrays. _Bioinformatics_. doi: [10.1093/bioinformatics/btz540](https://doi.org/10.1093/bioinformatics/btz540).
 
 Durand, N.C., Shamim, M.S., Machol, I., Rao, S.S.P., Huntley, M.H., Lander, E.S., Aiden, E.L., 2016. Juicer Provides a One - Click System for Analyzing Loop-Resolution Hi-C Experiments. Cell Syst. 3, 95–98. https://doi.org/10.1016/j.cels.2016.07.002
 
@@ -44,6 +45,7 @@ Legland, D., Arganda-Carreras, I., Andrey, P., 2016. MorphoLibJ: integrated libr
 
 Schneider, C.A., Rasband, W.S., Eliceiri, K.W., 2012. NIH Image to ImageJ: 25 years of image analysis. Nat. Methods 9,
 671–675. https://doi.org/10.1038/nmeth.2089.
+
 
 ## Citing SIP
 
