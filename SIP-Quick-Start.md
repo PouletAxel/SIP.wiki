@@ -13,9 +13,11 @@ enable the download.
 
 2. Download the dependencies which will be used within SIP later:
     * a. juicer toolbox: A program used to dump the data from the .hic file is available here:(https://github.com/aidenlab/juicer/wiki/Download), (Durand et al., 2016).
-    * b. Chromosome size file with each chromosome. The format is each line tab-delimited with:
+    * b. if you want use SIP with .mcool file you have to install cooler (https://github.com/mirnylab/cooler) and cooltools (https://github.com/mirnylab/cooltools). But those dependencies are not mecessary if you are only running SIP with .hic file. 
+    * c. Chromosome size file with each chromosome. The format is each line tab-delimited with:
 
 > `chrName   size`
+
 
 ## Command line usage
 
@@ -25,10 +27,11 @@ SIP Version 1 run with java 8
 
 Usage:
 * `java -jar SIP.jar hic <hicFile> <chrSizeFile> <Output> <juicerToolsPath> [options]`
+* `java -jar SIP.jar cool <mcoolFile> <chrSizeFile> <Output> <cooltoolsPath> <coolerPath> [options]`
 * `java -jar SIP.jar processed <Directory with processed data> <chrSizeFile> <Output> [options]`
 
-For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/download/SIP_HiC_v1.3.3/SIP_Manual.pdf))
+For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/))
 
 ## GUI usage
 
-For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/download/SIP_HiC_v1.3.3/SIP_Manual.pdf))
+For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/))
