@@ -7,7 +7,6 @@ More info on the parameters [here](https://github.com/PouletAxel/SIP/wiki/Explan
 #### Usage:
 * `java -jar SIP_HiC.jar hic <hicFile> <chrSizeFile> <Output> <juicerToolsPath> [options]`
 * `java -jar SIP_HiC.jar cool <mcoolFile> <chrSizeFile> <Output> <cooltoolsPath> <coolerPath> [options]`
-
 * `java -jar SIP_HiC.jar processed <Directory with processed data> <chrSizeFile> <Output> [options]`
 
 #### Parameters:
