@@ -12,9 +12,9 @@ server or computer. Because this is a jar file, MAC users may have to change the
 enable the download.
 
 2. Download the dependencies which will be used within SIP later:
-    * a. juicer toolbox: A program used to dump the data from the .hic file is available here:(https://github.com/aidenlab/juicer/wiki/Download), (Durand et al., 2016).
-    * b. if you want use SIP with .mcool file you have to install cooler (https://github.com/mirnylab/cooler) and cooltools (https://github.com/mirnylab/cooltools). But those dependencies are not mecessary if you are only running SIP with .hic file. 
-    * c. Chromosome size file with each chromosome. The format is each line tab-delimited with:
+    * **a. juicer toolbox:** A program used to dump the data from the .hic file is available here:(https://github.com/aidenlab/juicer/wiki/Download), (Durand et al., 2016).
+    * **b. cooler and cooltols:** if you want use SIP with .mcool file you have to install cooler (https://github.com/mirnylab/cooler) and cooltools (https://github.com/mirnylab/cooltools). **But those dependencies are not necessary if you are only running SIP with .hic file.** 
+    * c. **Chromosome size file:** with each chromosome. The format is each line tab-delimited with:
 
 > `chrName   size`
 
