@@ -1,14 +1,14 @@
-SIP was designed to run quickly and to provide users with complete control so that optimization of loops is feasible. To optimize parameters we suggest running SIP on a single chromosome (only include one chromosome in the size file) and checking the results visually in [Juicebox](https://github.com/aidenlab/Juicebox). This guide is meant to provide information for the parameters during the optimization process.
+SIP was designed to run quickly and to provide users with complete control so that optimization of loops is feasible. To optimize parameters we suggest running SIP on a single chromosome (only include one chromosome in the size file) and checking the results visually in [Juicebox](https://github.com/aidenlab/Juicebox) or in [HiGlass](https://higlass.io/). This guide is meant to provide information for the parameters during the optimization process.
 
 #### hic or processed method:
 
-The program has two options **hic** or **processed**. With the **hic** option, your input will be a juicer derived .hic file. Advice: Run our method with the hic file q30.
+The program has three input options **cool** , **hic** , or **processed**. With the **cool** option, your input should be a .mcool file. With the **hic** option, your input should be a juicer derived .hic file. Advice: Run our method with the hic file q30.
 
 _For example: https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined_30.hic_
 
-Note: We recommend downloading the .hic file first to run SIP faster, but a web address to the .hic file can be used. 
+Note: A web address to a .hic file can be used, but we recommend downloading the .mcool or .hic file first to run SIP faster. 
 
-Use the **processed** option if you have already run SIP and are optimizing parameters. This avoids the time it takes to dump the observed values from the .hic file. Alternatively, users can create their own processed files with the following format:
+Use the **processed** option if you have already run SIP and are optimizing parameters. This avoids the time it takes to dump the observed values from the .hic or .mcool file. Alternatively, users can create their own processed files with the following format:
 
 _The processed files have this format (tabulated file without header):_
 
