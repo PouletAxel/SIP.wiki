@@ -23,7 +23,7 @@ enable the download.
 
 For the help menu: java -jar SIP_HiC.jar -h
 
-SIP Version 1 run with java 8
+SIP run with java 8
 
 Usage:
 * `java -jar SIP.jar hic <hicFile> <chrSizeFile> <Output> <juicerToolsPath> [options]`
