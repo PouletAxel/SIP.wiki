@@ -41,6 +41,39 @@ Alternately, you should be able to just double-click on the jar file if java fil
 
 For more information download documentation ([SIP HiC documentation](https://github.com/PouletAxel/SIP/releases/))
 
+## Output bedpe file
+
+Each row corresponds to the 15 columns of the output file
+
+**1 chromosome1:** Left anchor chromosome
+
+**2 x1:** Left anchor coordinate start
+
+**3 x2:** Left anchor coordinate end
+
+**4 chromosome2:** Right anchor chromosome
+
+**5 y1:** Right anchor coordinate start
+
+**6 y2:** Right anchor coordinate end
+
+**7 color:** color for the loops display on juicer (black default)
+
+**8 APScoreAvg:** peak analysis score of the loop
+
+**9 ProbabilityofEnrichment:** Poisson Probability Score
+
+**10 RegAPScoreAvg:** regional peak analysis score (taking the Average value of the neighborhood 9 of the loop)
+
+**11 Avg_diffMaxNeihgboor_1:** avg differential between the loops and the 8 forming the first neighborhood
+
+**12 Avg_diffMaxNeihgboor_2:** avg differential between the loops and the 24 forming the first and second neighborhood
+
+**13 avg:** Average value of the neighborhood 9 of the loop
+
+**14 std:** Std value of the neighborhood 9 of the loop
+
+**15 value:** value of the loop
 
 ## Citing SIP
 
